@@ -130,3 +130,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 129,2026-11-27T20:52:00+00:00,2026-11-29T15:30:00+00:00,Super League Greece,OFI,Levadiakos,Levadiakos,0.5,1.88,0.5515,0.5091,1-0,Not covered,-1.0,1.63,11.0
 126,2026-11-27T20:52:00+00:00,2026-11-29T15:45:00+00:00,Eredivisie,PEC Zwolle,AZ Alkmaar,PEC Zwolle,1.0,1.98,0.5168,0.4857,1-1,Covered,0.98,2.07,-6.56
 127,2026-11-27T20:52:00+00:00,2026-11-29T16:00:00+00:00,Süper Lig,Fenerbahçe,Erzurumspor FK,Erzurumspor FK,1.75,1.85,0.5822,0.517,3-0,Not covered,-1.0,1.85,-2.76
+130,2026-11-27T20:52:00+00:00,2026-11-29T16:15:00+00:00,Serie B,Sampdoria,Cremonese,Cremonese,0.0,1.95,0.5432,0.4935,1-2,Covered,0.95,1.83,4.2
