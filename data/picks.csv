@@ -119,3 +119,5 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 109,2026-11-26T20:46:00+00:00,2026-11-28T17:45:00+00:00,Eredivisie,PSV Eindhoven,GO Ahead Eagles,GO Ahead Eagles,2.0,1.97,0.5246,0.4856,4-0,Not covered,-1.0,1.97,-2.77
 108,2026-11-26T20:46:00+00:00,2026-11-28T19:45:00+00:00,Ligue 1,Paris Saint Germain,Lorient,Lorient,2.0,1.86,0.5538,0.5219,2-0,Push,0.0,1.88,-3.66
 111,2026-11-26T20:46:00+00:00,2026-11-28T20:00:00+00:00,La Liga,Real Madrid,Alaves,Alaves,2.5,1.82,0.5654,0.5285,1-2,Covered,0.82,1.71,2.81
+128,2026-11-27T20:52:00+00:00,2026-11-29T12:30:00+00:00,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,Energie Cottbus,1.0,1.9,0.5475,0.5065,2-1,Push,0.0,2.05,-9.87
+133,2026-11-27T20:52:00+00:00,2026-11-29T13:00:00+00:00,Segunda División,Granada CF,AD Ceuta FC,AD Ceuta FC,1.0,1.9,0.557,0.5065,3-1,Not covered,-1.0,1.68,9.8
