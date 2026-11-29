@@ -121,3 +121,8 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 111,2026-11-26T20:46:00+00:00,2026-11-28T20:00:00+00:00,La Liga,Real Madrid,Alaves,Alaves,2.5,1.82,0.5654,0.5285,1-2,Covered,0.82,1.71,2.81
 128,2026-11-27T20:52:00+00:00,2026-11-29T12:30:00+00:00,2. Bundesliga,1. FC Magdeburg,Energie Cottbus,Energie Cottbus,1.0,1.9,0.5475,0.5065,2-1,Push,0.0,2.05,-9.87
 133,2026-11-27T20:52:00+00:00,2026-11-29T13:00:00+00:00,Segunda División,Granada CF,AD Ceuta FC,AD Ceuta FC,1.0,1.9,0.557,0.5065,3-1,Not covered,-1.0,1.68,9.8
+125,2026-11-27T20:52:00+00:00,2026-11-29T13:30:00+00:00,Eredivisie,Feyenoord,Ajax,Feyenoord,-0.25,1.97,0.5378,0.4883,1-1,Half lost,-0.5,1.97,-2.51
+131,2026-11-27T20:52:00+00:00,2026-11-29T14:00:00+00:00,Serie B,Sudtirol,Mantova,Mantova,-0.25,2.13,0.4865,0.4524,0-2,Covered,1.13,2.14,-2.98
+121,2026-11-27T20:52:00+00:00,2026-11-29T14:05:00+00:00,Premier League,Brighton,Newcastle,Newcastle,1.0,1.93,0.5601,0.5051,0-1,Covered,0.93,2.06,-8.17
+122,2026-11-27T20:52:00+00:00,2026-11-29T14:05:00+00:00,Premier League,Fulham,Bournemouth,Fulham,0.0,2.1,0.5077,0.4643,1-2,Not covered,-1.0,2.11,-2.46
+123,2026-11-27T20:52:00+00:00,2026-11-29T14:05:00+00:00,Premier League,Sunderland,Tottenham,Tottenham,-0.5,2.03,0.5499,0.4808,0-2,Covered,1.03,2.0,-0.31
