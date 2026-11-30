@@ -133,3 +133,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 130,2026-11-27T20:52:00+00:00,2026-11-29T16:15:00+00:00,Serie B,Sampdoria,Cremonese,Cremonese,0.0,1.95,0.5432,0.4935,1-2,Covered,0.95,1.83,4.2
 124,2026-11-27T20:52:00+00:00,2026-11-29T17:00:00+00:00,Serie A,AS Roma,Monza,Monza,2.0,1.95,0.5584,0.4974,4-0,Not covered,-1.0,1.86,2.24
 132,2026-11-27T20:52:00+00:00,2026-11-29T20:00:00+00:00,Segunda División,Almeria,Sporting Gijon,Sporting Gijon,0.75,1.97,0.5258,0.4883,1-0,Half lost,-0.5,2.14,-10.55
+136,2026-11-28T20:24:00+00:00,2026-11-30T16:00:00+00:00,Süper Lig,Göztepe,Trabzonspor,Göztepe,0.25,2.04,0.5042,0.4715,0-1,Not covered,-1.0,2.19,-9.39
