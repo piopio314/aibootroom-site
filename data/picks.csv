@@ -144,3 +144,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 145,2026-11-30T20:40:00+00:00,2026-12-02T19:30:00+00:00,Premier League,Manchester City,Leeds,Manchester City,-1.0,2.07,0.5007,0.4679,2-0,Covered,1.07,2.09,-3.65
 140,2026-11-30T20:40:00+00:00,2026-12-02T20:15:00+00:00,Premier League,Bournemouth,Brighton,Bournemouth,-0.25,1.96,0.5416,0.4974,0-0,Half lost,-0.5,1.89,1.74
 141,2026-11-30T20:40:00+00:00,2026-12-02T20:15:00+00:00,Premier League,Brentford,Arsenal,Arsenal,-0.5,1.94,0.5405,0.5026,1-1,Not covered,-1.0,2.03,-6.21
+146,2026-11-30T20:40:00+00:00,2026-12-02T20:30:00+00:00,La Liga,Barcelona,Atletico Madrid,Atletico Madrid,1.5,1.88,0.5586,0.5179,2-1,Covered,0.88,1.91,-3.37
