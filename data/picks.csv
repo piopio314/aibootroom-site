@@ -169,3 +169,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 169,2026-12-03T20:38:00+00:00,2026-12-05T17:30:00+00:00,La Liga,Villarreal,Real Sociedad,Real Sociedad,0.75,1.95,0.5411,0.5,3-1,Not covered,-1.0,1.66,14.28
 163,2026-12-03T20:38:00+00:00,2026-12-05T17:45:00+00:00,Eredivisie,Sparta Rotterdam,NEC Nijmegen,NEC Nijmegen,-0.5,2.02,0.5115,0.478,0-3,Covered,1.02,2.17,-9.54
 164,2026-12-03T20:38:00+00:00,2026-12-05T18:00:00+00:00,Primeira Liga,Santa Clara,FC Porto,FC Porto,-1.25,2.04,0.5082,0.4729,2-2,Not covered,-1.0,2.18,-9.16
+162,2026-12-03T20:38:00+00:00,2026-12-05T19:00:00+00:00,Eredivisie,AZ Alkmaar,PSV Eindhoven,AZ Alkmaar,0.25,1.86,0.5492,0.5181,1-2,Not covered,-1.0,1.93,-6.05
+161,2026-12-03T20:38:00+00:00,2026-12-05T19:45:00+00:00,Ligue 1,Strasbourg,Lorient,Lorient,0.5,1.83,0.5621,0.5308,0-2,Covered,0.83,1.78,0.32
+166,2026-12-03T20:38:00+00:00,2026-12-05T20:00:00+00:00,La Liga,Barcelona,Celta Vigo,Celta Vigo,2.25,2.01,0.5617,0.4793,4-1,Not covered,-1.0,1.78,9.26
