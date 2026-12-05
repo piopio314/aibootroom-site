@@ -163,3 +163,5 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 159,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Championship,Wolves,Southampton,Wolves,-0.5,1.82,0.5709,0.5297,4-1,Covered,0.82,1.73,2.09
 173,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Scottish Premiership,Celtic,ST Johnstone,ST Johnstone,2.0,2.0,0.5161,0.4792,5-1,Not covered,-1.0,1.93,0.52
 174,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Scottish Premiership,Dundee,Falkirk,Dundee,0.0,2.02,0.5073,0.4753,1-0,Covered,1.02,1.81,8.97
+168,2026-12-03T20:38:00+00:00,2026-12-05T15:15:00+00:00,La Liga,Rayo Vallecano,Levante,Rayo Vallecano,-0.75,2.04,0.5098,0.4783,2-1,Half covered,0.52,2.05,-2.41
+171,2026-12-03T20:38:00+00:00,2026-12-05T16:00:00+00:00,Süper Lig,Başakşehir,Fenerbahçe,Fenerbahçe,-0.5,1.94,0.5359,0.4961,2-2,Not covered,-1.0,1.68,11.7
