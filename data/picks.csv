@@ -149,3 +149,9 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 150,2026-12-02T20:24:00+00:00,2026-12-04T19:00:00+00:00,Ligue 2,Montpellier,Nantes,Nantes,0.0,1.95,0.5317,0.4909,1-1,Push,0.0,2.02,-6.26
 147,2026-12-02T20:24:00+00:00,2026-12-04T19:30:00+00:00,Bundesliga,Bayern München,SC Paderborn 07,SC Paderborn 07,2.25,1.99,0.6131,0.4884,1-0,Covered,0.99,2.02,-4.87
 148,2026-12-02T20:24:00+00:00,2026-12-04T19:45:00+00:00,Ligue 1,Toulouse,Paris Saint Germain,Paris Saint Germain,-1.25,2.03,0.5071,0.4808,0-2,Covered,1.03,1.89,5.37
+153,2026-12-03T20:38:00+00:00,2026-12-05T12:30:00+00:00,Premier League,Chelsea,Liverpool,Liverpool,-0.5,2.07,0.5067,0.4692,3-0,Not covered,-1.0,2.07,-2.59
+154,2026-12-03T20:38:00+00:00,2026-12-05T12:30:00+00:00,Championship,Bolton,Blackburn,Bolton,-0.25,2.04,0.5445,0.4729,3-1,Covered,1.04,1.99,0.17
+155,2026-12-03T20:38:00+00:00,2026-12-05T12:30:00+00:00,Championship,Bristol City,Swansea,Bristol City,0.0,1.92,0.5394,0.5013,2-4,Not covered,-1.0,1.96,-4.49
+158,2026-12-03T20:38:00+00:00,2026-12-05T12:30:00+00:00,Championship,Watford,Millwall,Millwall,-0.25,2.01,0.5178,0.4793,1-2,Covered,1.01,1.94,1.02
+167,2026-12-03T20:38:00+00:00,2026-12-05T13:00:00+00:00,La Liga,Racing Santander,Deportivo La Coruna,Deportivo La Coruna,0.25,1.85,0.599,0.5269,1-2,Covered,0.85,1.89,-3.97
+170,2026-12-03T20:38:00+00:00,2026-12-05T13:00:00+00:00,Süper Lig,Amed,Alanyaspor,Alanyaspor,1.0,1.92,0.5689,0.5013,1-1,Covered,0.92,1.95,-4.0
