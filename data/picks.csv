@@ -155,3 +155,11 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 158,2026-12-03T20:38:00+00:00,2026-12-05T12:30:00+00:00,Championship,Watford,Millwall,Millwall,-0.25,2.01,0.5178,0.4793,1-2,Covered,1.01,1.94,1.02
 167,2026-12-03T20:38:00+00:00,2026-12-05T13:00:00+00:00,La Liga,Racing Santander,Deportivo La Coruna,Deportivo La Coruna,0.25,1.85,0.599,0.5269,1-2,Covered,0.85,1.89,-3.97
 170,2026-12-03T20:38:00+00:00,2026-12-05T13:00:00+00:00,Süper Lig,Amed,Alanyaspor,Alanyaspor,1.0,1.92,0.5689,0.5013,1-1,Covered,0.92,1.95,-4.0
+172,2026-12-03T20:38:00+00:00,2026-12-05T14:00:00+00:00,Serie B,Modena,Arezzo,Arezzo,1.25,1.93,0.5413,0.5,3-0,Not covered,-1.0,2.08,-9.41
+151,2026-12-03T20:38:00+00:00,2026-12-05T14:30:00+00:00,Bundesliga,Union Berlin,Hamburger SV,Union Berlin,-0.25,2.13,0.5017,0.458,1-2,Not covered,-1.0,2.16,-3.77
+152,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Premier League,Aston Villa,Crystal Palace,Crystal Palace,0.75,2.01,0.5353,0.4846,3-3,Covered,1.01,2.06,-4.36
+156,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Championship,Cardiff,Lincoln,Lincoln,0.75,1.94,0.533,0.4961,3-2,Half lost,-0.5,1.88,0.72
+157,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Championship,Stoke City,QPR,QPR,0.0,2.11,0.4927,0.4562,1-0,Not covered,-1.0,1.99,3.61
+159,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Championship,Wolves,Southampton,Wolves,-0.5,1.82,0.5709,0.5297,4-1,Covered,0.82,1.73,2.09
+173,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Scottish Premiership,Celtic,ST Johnstone,ST Johnstone,2.0,2.0,0.5161,0.4792,5-1,Not covered,-1.0,1.93,0.52
+174,2026-12-03T20:38:00+00:00,2026-12-05T15:00:00+00:00,Scottish Premiership,Dundee,Falkirk,Dundee,0.0,2.02,0.5073,0.4753,1-0,Covered,1.02,1.81,8.97
