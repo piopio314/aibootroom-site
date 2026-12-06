@@ -187,3 +187,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 182,2026-12-04T20:57:00+00:00,2026-12-06T17:30:00+00:00,La Liga,Getafe,Valencia,Getafe,-0.25,2.18,0.4838,0.4481,0-3,Not covered,-1.0,2.31,-8.21
 186,2026-12-04T20:57:00+00:00,2026-12-06T17:30:00+00:00,Super League Greece,PAOK,Volos NFC,Volos NFC,2.0,1.97,0.5253,0.4843,2-0,Push,0.0,1.92,-0.74
 189,2026-12-04T20:57:00+00:00,2026-12-06T17:30:00+00:00,Segunda División,Sporting Gijon,Granada CF,Sporting Gijon,-0.25,2.05,0.5034,0.4689,0-0,Half lost,-0.5,1.8,10.63
+179,2026-12-04T20:57:00+00:00,2026-12-06T19:45:00+00:00,Serie A,AC Milan,Parma,Parma,1.75,2.07,0.5007,0.4692,1-0,Covered,1.07,1.81,11.66
