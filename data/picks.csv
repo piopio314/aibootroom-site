@@ -173,3 +173,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 161,2026-12-03T20:38:00+00:00,2026-12-05T19:45:00+00:00,Ligue 1,Strasbourg,Lorient,Lorient,0.5,1.83,0.5621,0.5308,0-2,Covered,0.83,1.78,0.32
 166,2026-12-03T20:38:00+00:00,2026-12-05T20:00:00+00:00,La Liga,Barcelona,Celta Vigo,Celta Vigo,2.25,2.01,0.5617,0.4793,4-1,Not covered,-1.0,1.78,9.26
 165,2026-12-03T20:38:00+00:00,2026-12-05T20:30:00+00:00,Primeira Liga,SC Braga,Arouca,SC Braga,-1.0,1.96,0.5248,0.4896,3-2,Push,0.0,1.98,-3.25
+183,2026-12-04T20:57:00+00:00,2026-12-06T10:30:00+00:00,Süper Lig,Erzurumspor FK,Kocaelispor,Erzurumspor FK,0.0,1.93,0.5479,0.5,2-2,Push,0.0,1.96,-3.99
