@@ -174,3 +174,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 166,2026-12-03T20:38:00+00:00,2026-12-05T20:00:00+00:00,La Liga,Barcelona,Celta Vigo,Celta Vigo,2.25,2.01,0.5617,0.4793,4-1,Not covered,-1.0,1.78,9.26
 165,2026-12-03T20:38:00+00:00,2026-12-05T20:30:00+00:00,Primeira Liga,SC Braga,Arouca,SC Braga,-1.0,1.96,0.5248,0.4896,3-2,Push,0.0,1.98,-3.25
 183,2026-12-04T20:57:00+00:00,2026-12-06T10:30:00+00:00,Süper Lig,Erzurumspor FK,Kocaelispor,Erzurumspor FK,0.0,1.93,0.5479,0.5,2-2,Push,0.0,1.96,-3.99
+185,2026-12-04T20:57:00+00:00,2026-12-06T13:00:00+00:00,Super League Greece,Kalamata,Levadiakos,Levadiakos,0.25,1.83,0.5605,0.5234,3-1,Not covered,-1.0,1.65,7.13
