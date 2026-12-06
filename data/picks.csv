@@ -176,3 +176,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 183,2026-12-04T20:57:00+00:00,2026-12-06T10:30:00+00:00,Süper Lig,Erzurumspor FK,Kocaelispor,Erzurumspor FK,0.0,1.93,0.5479,0.5,2-2,Push,0.0,1.96,-3.99
 185,2026-12-04T20:57:00+00:00,2026-12-06T13:00:00+00:00,Super League Greece,Kalamata,Levadiakos,Levadiakos,0.25,1.83,0.5605,0.5234,3-1,Not covered,-1.0,1.65,7.13
 180,2026-12-04T20:57:00+00:00,2026-12-06T13:30:00+00:00,Eredivisie,Ajax,Utrecht,Utrecht,1.5,1.98,0.5239,0.487,4-0,Not covered,-1.0,2.09,-8.65
+177,2026-12-04T20:57:00+00:00,2026-12-06T14:00:00+00:00,Ligue 1,Estac Troyes,Lyon,Estac Troyes,0.5,1.9,0.5479,0.5141,1-2,Not covered,-1.0,1.92,-3.3
+178,2026-12-04T20:57:00+00:00,2026-12-06T14:00:00+00:00,Serie A,Lazio,Atalanta,Atalanta,0.5,1.87,0.5746,0.5217,2-2,Covered,0.87,1.98,-7.45
+184,2026-12-04T20:57:00+00:00,2026-12-06T14:00:00+00:00,Super League Greece,Asteras Tripolis,Kifisia,Asteras Tripolis,-0.25,1.99,0.5188,0.4818,1-4,Not covered,-1.0,2.07,-6.62
