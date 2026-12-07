@@ -188,3 +188,5 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 186,2026-12-04T20:57:00+00:00,2026-12-06T17:30:00+00:00,Super League Greece,PAOK,Volos NFC,Volos NFC,2.0,1.97,0.5253,0.4843,2-0,Push,0.0,1.92,-0.74
 189,2026-12-04T20:57:00+00:00,2026-12-06T17:30:00+00:00,Segunda División,Sporting Gijon,Granada CF,Sporting Gijon,-0.25,2.05,0.5034,0.4689,0-0,Half lost,-0.5,1.8,10.63
 179,2026-12-04T20:57:00+00:00,2026-12-06T19:45:00+00:00,Serie A,AC Milan,Parma,Parma,1.75,2.07,0.5007,0.4692,1-0,Covered,1.07,1.81,11.66
+192,2026-12-05T20:37:00+00:00,2026-12-07T17:00:00+00:00,Süper Lig,Kasımpaşa,Göztepe,Göztepe,0.0,1.93,0.5352,0.4987,1-1,Push,0.0,2.04,-7.7
+191,2026-12-05T20:37:00+00:00,2026-12-07T17:30:00+00:00,Serie A,Venezia,Sassuolo,Venezia,-0.25,1.9,0.5437,0.5141,2-1,Covered,0.9,2.03,-8.64
