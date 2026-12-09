@@ -197,3 +197,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 199,2026-12-07T20:11:00+00:00,2026-12-09T18:00:00+00:00,Serie B,Hellas Verona,Avellino,Hellas Verona,-0.75,1.99,0.5225,0.4831,1-0,Half covered,0.495,1.95,-0.5
 198,2026-12-07T20:11:00+00:00,2026-12-09T19:00:00+00:00,Serie B,Palermo,Cremonese,Cremonese,0.5,1.98,0.5201,0.4857,2-2,Covered,0.98,2.18,-11.83
 196,2026-12-07T20:11:00+00:00,2026-12-09T19:45:00+00:00,Championship,Lincoln,Stoke City,Lincoln,0.25,1.83,0.5652,0.5259,2-0,Covered,0.83,1.94,-8.03
+197,2026-12-07T20:11:00+00:00,2026-12-09T20:00:00+00:00,Championship,Southampton,Burnley,Burnley,0.75,2.04,0.5157,0.4715,1-1,Covered,1.04,2.07,-3.72
