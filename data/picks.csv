@@ -195,3 +195,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 194,2026-12-06T20:28:00+00:00,2026-12-08T19:45:00+00:00,Championship,QPR,Wolves,Wolves,-0.25,1.93,0.5349,0.4987,0-1,Covered,0.93,1.89,-0.29
 195,2026-12-06T20:28:00+00:00,2026-12-08T19:45:00+00:00,Championship,Wrexham,Charlton,Charlton,0.75,1.88,0.5506,0.5117,2-0,Not covered,-1.0,1.86,-1.2
 199,2026-12-07T20:11:00+00:00,2026-12-09T18:00:00+00:00,Serie B,Hellas Verona,Avellino,Hellas Verona,-0.75,1.99,0.5225,0.4831,1-0,Half covered,0.495,1.95,-0.5
+198,2026-12-07T20:11:00+00:00,2026-12-09T19:00:00+00:00,Serie B,Palermo,Cremonese,Cremonese,0.5,1.98,0.5201,0.4857,2-2,Covered,0.98,2.18,-11.83
