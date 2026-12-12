@@ -222,3 +222,5 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 225,2026-12-10T20:47:00+00:00,2026-12-12T16:00:00+00:00,Süper Lig,Eyüpspor,Galatasaray,Eyüpspor,2.25,1.91,0.5457,0.5026,0-4,Not covered,-1.0,2.05,-10.44
 215,2026-12-10T20:47:00+00:00,2026-12-12T16:15:00+00:00,Ligue 1,Paris Saint Germain,Paris FC,Paris FC,1.25,1.99,0.5489,0.491,2-0,Not covered,-1.0,1.86,4.82
 217,2026-12-10T20:47:00+00:00,2026-12-12T17:00:00+00:00,Serie A,Lecce,Sassuolo,Sassuolo,0.0,1.99,0.5235,0.491,0-1,Covered,0.99,1.84,6.07
+207,2026-12-10T20:47:00+00:00,2026-12-12T17:30:00+00:00,Bundesliga,Borussia Mönchengladbach,Eintracht Frankfurt,Borussia Mönchengladbach,0.25,1.92,0.5531,0.509,2-2,Half covered,0.46,1.94,-3.26
+222,2026-12-10T20:47:00+00:00,2026-12-12T17:30:00+00:00,La Liga,Malaga,Barcelona,Malaga,2.5,1.97,0.6099,0.4936,0-6,Not covered,-1.0,1.76,8.1
