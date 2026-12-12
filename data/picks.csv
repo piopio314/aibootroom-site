@@ -225,3 +225,5 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 207,2026-12-10T20:47:00+00:00,2026-12-12T17:30:00+00:00,Bundesliga,Borussia Mönchengladbach,Eintracht Frankfurt,Borussia Mönchengladbach,0.25,1.92,0.5531,0.509,2-2,Half covered,0.46,1.94,-3.26
 222,2026-12-10T20:47:00+00:00,2026-12-12T17:30:00+00:00,La Liga,Malaga,Barcelona,Malaga,2.5,1.97,0.6099,0.4936,0-6,Not covered,-1.0,1.76,8.1
 214,2026-12-10T20:47:00+00:00,2026-12-12T19:45:00+00:00,Ligue 1,Stade Brestois 29,Estac Troyes,Estac Troyes,0.75,1.89,0.5607,0.5141,0-1,Covered,0.89,1.86,-0.45
+219,2026-12-10T20:47:00+00:00,2026-12-12T20:00:00+00:00,Eredivisie,PEC Zwolle,Excelsior,PEC Zwolle,-0.25,2.09,0.5076,0.4613,0-2,Not covered,-1.0,2.13,-4.56
+221,2026-12-10T20:47:00+00:00,2026-12-12T20:00:00+00:00,La Liga,Real Betis,Racing Santander,Racing Santander,1.5,1.96,0.5391,0.4974,1-1,Covered,0.96,1.76,8.45
