@@ -224,3 +224,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 217,2026-12-10T20:47:00+00:00,2026-12-12T17:00:00+00:00,Serie A,Lecce,Sassuolo,Sassuolo,0.0,1.99,0.5235,0.491,0-1,Covered,0.99,1.84,6.07
 207,2026-12-10T20:47:00+00:00,2026-12-12T17:30:00+00:00,Bundesliga,Borussia Mönchengladbach,Eintracht Frankfurt,Borussia Mönchengladbach,0.25,1.92,0.5531,0.509,2-2,Half covered,0.46,1.94,-3.26
 222,2026-12-10T20:47:00+00:00,2026-12-12T17:30:00+00:00,La Liga,Malaga,Barcelona,Malaga,2.5,1.97,0.6099,0.4936,0-6,Not covered,-1.0,1.76,8.1
+214,2026-12-10T20:47:00+00:00,2026-12-12T19:45:00+00:00,Ligue 1,Stade Brestois 29,Estac Troyes,Estac Troyes,0.75,1.89,0.5607,0.5141,0-1,Covered,0.89,1.86,-0.45
