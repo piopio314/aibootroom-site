@@ -205,3 +205,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 202,2026-12-09T20:26:00+00:00,2026-12-11T20:00:00+00:00,La Liga,Elche,Sevilla,Sevilla,-0.5,2.02,0.5179,0.4821,0-0,Not covered,-1.0,1.94,2.03
 224,2026-12-10T20:47:00+00:00,2026-12-12T10:30:00+00:00,Süper Lig,Erzurumspor FK,Kasımpaşa,Erzurumspor FK,0.0,1.84,0.5566,0.5233,0-1,Not covered,-1.0,1.78,0.66
 212,2026-12-10T20:47:00+00:00,2026-12-12T12:30:00+00:00,Championship,Preston,Middlesbrough,Middlesbrough,-1.25,2.06,0.5083,0.4677,1-3,Covered,1.06,2.06,-2.53
+228,2026-12-10T20:47:00+00:00,2026-12-12T13:00:00+00:00,Segunda División,Leganes,AD Ceuta FC,AD Ceuta FC,0.5,2.01,0.5115,0.4793,3-3,Covered,1.01,2.06,-4.9
