@@ -207,3 +207,7 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 212,2026-12-10T20:47:00+00:00,2026-12-12T12:30:00+00:00,Championship,Preston,Middlesbrough,Middlesbrough,-1.25,2.06,0.5083,0.4677,1-3,Covered,1.06,2.06,-2.53
 228,2026-12-10T20:47:00+00:00,2026-12-12T13:00:00+00:00,Segunda División,Leganes,AD Ceuta FC,AD Ceuta FC,0.5,2.01,0.5115,0.4793,3-3,Covered,1.01,2.06,-4.9
 216,2026-12-10T20:47:00+00:00,2026-12-12T14:00:00+00:00,Serie A,Cagliari,Venezia,Venezia,0.0,1.96,0.5377,0.4974,0-0,Push,0.0,1.78,7.68
+205,2026-12-10T20:47:00+00:00,2026-12-12T14:30:00+00:00,Bundesliga,Borussia Dortmund,FC Augsburg,FC Augsburg,1.25,1.85,0.5652,0.5269,4-2,Not covered,-1.0,1.71,5.31
+206,2026-12-10T20:47:00+00:00,2026-12-12T14:30:00+00:00,Bundesliga,1. FC Köln,RB Leipzig,1. FC Köln,0.5,2.04,0.5189,0.4783,4-1,Covered,1.04,2.1,-4.73
+208,2026-12-10T20:47:00+00:00,2026-12-12T14:30:00+00:00,Bundesliga,SC Paderborn 07,SV Elversberg,SV Elversberg,0.25,1.85,0.554,0.5281,1-4,Covered,0.85,1.84,-1.4
+209,2026-12-10T20:47:00+00:00,2026-12-12T14:30:00+00:00,Bundesliga,VfB Stuttgart,Union Berlin,Union Berlin,1.5,1.86,0.5687,0.5243,2-1,Covered,0.86,1.76,2.7
