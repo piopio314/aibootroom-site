@@ -229,3 +229,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 221,2026-12-10T20:47:00+00:00,2026-12-12T20:00:00+00:00,La Liga,Real Betis,Racing Santander,Racing Santander,1.5,1.96,0.5391,0.4974,1-1,Covered,0.96,1.76,8.45
 241,2026-12-11T20:56:00+00:00,2026-12-13T11:15:00+00:00,Eredivisie,PSV Eindhoven,Telstar,Telstar,2.75,1.86,0.5862,0.5105,4-1,Half lost,-0.5,1.6,11.04
 238,2026-12-11T20:56:00+00:00,2026-12-13T11:30:00+00:00,Serie A,Lazio,AS Roma,AS Roma,-0.5,2.05,0.5151,0.4757,2-1,Not covered,-1.0,2.19,-8.95
+229,2026-12-11T20:56:00+00:00,2026-12-13T12:30:00+00:00,Jupiler Pro League,Anderlecht,Charleroi,Anderlecht,-0.75,2.04,0.5075,0.4729,3-0,Covered,1.04,2.25,-11.91
+244,2026-12-11T20:56:00+00:00,2026-12-13T13:00:00+00:00,La Liga,Atletico Madrid,Valencia,Valencia,1.5,1.9,0.5577,0.5128,2-2,Covered,0.9,1.69,8.91
+246,2026-12-11T20:56:00+00:00,2026-12-13T13:00:00+00:00,Süper Lig,Rizespor,Başakşehir,Başakşehir,0.25,1.93,0.5294,0.4987,2-0,Not covered,-1.0,2.02,-6.96
