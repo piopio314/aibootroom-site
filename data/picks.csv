@@ -232,3 +232,9 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 229,2026-12-11T20:56:00+00:00,2026-12-13T12:30:00+00:00,Jupiler Pro League,Anderlecht,Charleroi,Anderlecht,-0.75,2.04,0.5075,0.4729,3-0,Covered,1.04,2.25,-11.91
 244,2026-12-11T20:56:00+00:00,2026-12-13T13:00:00+00:00,La Liga,Atletico Madrid,Valencia,Valencia,1.5,1.9,0.5577,0.5128,2-2,Covered,0.9,1.69,8.91
 246,2026-12-11T20:56:00+00:00,2026-12-13T13:00:00+00:00,Süper Lig,Rizespor,Başakşehir,Başakşehir,0.25,1.93,0.5294,0.4987,2-0,Not covered,-1.0,2.02,-6.96
+232,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Premier League,Arsenal,Bournemouth,Arsenal,-1.0,2.08,0.4932,0.4667,4-1,Covered,1.08,2.18,-7.09
+233,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Premier League,Brighton,Everton,Everton,0.75,2.01,0.5297,0.4859,2-1,Half lost,-0.5,1.88,4.6
+236,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Premier League,Sunderland,Nottingham Forest,Nottingham Forest,-0.25,1.84,0.5953,0.5294,2-2,Half lost,-0.5,1.85,-2.4
+237,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie A,Inter,Torino,Torino,1.75,2.03,0.5475,0.4795,3-3,Covered,1.03,1.9,3.85
+248,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie B,Cremonese,Carrarese,Cremonese,-0.25,1.85,0.5564,0.5207,2-2,Half lost,-0.5,1.78,0.99
+249,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie B,Sudtirol,Hellas Verona,Hellas Verona,-0.5,2.0,0.5279,0.4819,1-0,Not covered,-1.0,1.99,-1.79
