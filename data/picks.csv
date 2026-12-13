@@ -240,3 +240,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 249,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie B,Sudtirol,Hellas Verona,Hellas Verona,-0.5,2.0,0.5279,0.4819,1-0,Not covered,-1.0,1.99,-1.79
 230,2026-12-11T20:56:00+00:00,2026-12-13T15:00:00+00:00,Jupiler Pro League,Club Brugge KV,KVC Westerlo,Club Brugge KV,-2.25,2.03,0.5026,0.4727,2-1,Not covered,-1.0,1.92,2.29
 250,2026-12-11T20:56:00+00:00,2026-12-13T15:00:00+00:00,Scottish Premiership,Heart Of Midlothian,Motherwell,Motherwell,1.0,1.94,0.5402,0.4948,3-0,Not covered,-1.0,2.44,-22.88
+231,2026-12-11T20:56:00+00:00,2026-12-13T16:30:00+00:00,Bundesliga,1899 Hoffenheim,Bayern München,1899 Hoffenheim,0.75,1.88,0.5443,0.5192,3-1,Covered,0.88,1.72,6.34
+234,2026-12-11T20:56:00+00:00,2026-12-13T16:30:00+00:00,Premier League,Coventry,Aston Villa,Aston Villa,-0.5,2.01,0.5251,0.4846,0-6,Covered,1.01,1.93,2.04
+247,2026-12-11T20:56:00+00:00,2026-12-13T17:00:00+00:00,Super League Greece,AEK Athens FC,Volos NFC,Volos NFC,2.25,1.93,0.5569,0.4934,4-0,Not covered,-1.0,1.87,-0.02
