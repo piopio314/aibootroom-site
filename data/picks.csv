@@ -250,3 +250,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 239,2026-12-11T20:56:00+00:00,2026-12-13T19:45:00+00:00,Serie A,Napoli,AC Milan,Napoli,-0.25,1.99,0.5537,0.491,1-1,Half lost,-0.5,1.95,0.01
 245,2026-12-11T20:56:00+00:00,2026-12-13T20:00:00+00:00,La Liga,Real Madrid,Osasuna,Osasuna,2.5,1.92,0.5474,0.5052,5-0,Not covered,-1.0,1.93,-3.02
 252,2026-12-11T20:56:00+00:00,2026-12-13T20:00:00+00:00,Segunda División,Valladolid,Tenerife,Tenerife,0.5,2.04,0.5034,0.4729,2-1,Not covered,-1.0,2.08,-4.24
+243,2026-12-11T20:56:00+00:00,2026-12-13T20:30:00+00:00,Primeira Liga,FC Porto,Estrela,Estrela,2.0,2.04,0.5127,0.4701,3-2,Covered,1.04,2.07,-4.28
