@@ -238,3 +238,5 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 237,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie A,Inter,Torino,Torino,1.75,2.03,0.5475,0.4795,3-3,Covered,1.03,1.9,3.85
 248,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie B,Cremonese,Carrarese,Cremonese,-0.25,1.85,0.5564,0.5207,2-2,Half lost,-0.5,1.78,0.99
 249,2026-12-11T20:56:00+00:00,2026-12-13T14:00:00+00:00,Serie B,Sudtirol,Hellas Verona,Hellas Verona,-0.5,2.0,0.5279,0.4819,1-0,Not covered,-1.0,1.99,-1.79
+230,2026-12-11T20:56:00+00:00,2026-12-13T15:00:00+00:00,Jupiler Pro League,Club Brugge KV,KVC Westerlo,Club Brugge KV,-2.25,2.03,0.5026,0.4727,2-1,Not covered,-1.0,1.92,2.29
+250,2026-12-11T20:56:00+00:00,2026-12-13T15:00:00+00:00,Scottish Premiership,Heart Of Midlothian,Motherwell,Motherwell,1.0,1.94,0.5402,0.4948,3-0,Not covered,-1.0,2.44,-22.88
