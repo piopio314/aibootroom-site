@@ -256,3 +256,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 254,2026-12-12T20:22:00+00:00,2026-12-14T19:45:00+00:00,Serie A,Juventus,Monza,Juventus,-1.25,1.93,0.5522,0.5051,1-2,Not covered,-1.0,1.92,-1.29
 253,2026-12-12T20:22:00+00:00,2026-12-14T20:00:00+00:00,Premier League,Hull City,Tottenham,Tottenham,-0.5,1.82,0.5693,0.5321,2-0,Not covered,-1.0,1.88,-5.06
 256,2026-12-12T20:22:00+00:00,2026-12-14T20:00:00+00:00,La Liga,Espanyol,Celta Vigo,Celta Vigo,0.0,2.06,0.5304,0.4731,1-1,Push,0.0,2.03,-0.41
+255,2026-12-12T20:22:00+00:00,2026-12-14T20:15:00+00:00,Primeira Liga,Benfica,SC Braga,SC Braga,1.25,1.85,0.5609,0.5207,3-2,Half covered,0.425,2.03,-11.05
