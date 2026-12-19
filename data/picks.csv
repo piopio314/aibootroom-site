@@ -262,3 +262,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 261,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Premier League,Brentford,Newcastle,Newcastle,0.5,1.94,0.5467,0.5026,1-4,Covered,0.94,1.86,1.71
 263,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Championship,Birmingham,West Ham,West Ham,-0.25,2.05,0.5163,0.4703,0-2,Covered,1.05,2.2,-9.47
 264,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Championship,Watford,Bolton,Watford,-0.25,2.04,0.5338,0.4715,3-2,Covered,1.04,2.15,-7.6
+277,2026-12-17T20:41:00+00:00,2026-12-19T13:00:00+00:00,Segunda División,Sabadell,Las Palmas,Sabadell,-0.5,1.91,0.5429,0.5039,2-1,Covered,0.91,1.93,-3.52
