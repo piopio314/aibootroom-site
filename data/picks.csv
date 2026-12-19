@@ -264,3 +264,8 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 264,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Championship,Watford,Bolton,Watford,-0.25,2.04,0.5338,0.4715,3-2,Covered,1.04,2.15,-7.6
 277,2026-12-17T20:41:00+00:00,2026-12-19T13:00:00+00:00,Segunda División,Sabadell,Las Palmas,Sabadell,-0.5,1.91,0.5429,0.5039,2-1,Covered,0.91,1.93,-3.52
 276,2026-12-17T20:41:00+00:00,2026-12-19T14:00:00+00:00,Serie B,Juve Stabia,Mantova,Mantova,-0.25,2.0,0.5211,0.4805,1-2,Covered,1.0,1.98,-1.54
+262,2026-12-17T20:41:00+00:00,2026-12-19T15:00:00+00:00,Premier League,Manchester City,Hull City,Manchester City,-1.75,1.86,0.5575,0.5169,2-1,Not covered,-1.0,1.77,1.58
+271,2026-12-17T20:41:00+00:00,2026-12-19T15:00:00+00:00,League One,Blackpool,Burton Albion,Blackpool,-0.5,1.98,0.5271,0.483,0-1,Not covered,-1.0,2.02,-4.82
+272,2026-12-17T20:41:00+00:00,2026-12-19T15:00:00+00:00,League One,Leyton Orient,Notts County,Notts County,0.0,2.01,0.5213,0.4766,0-1,Covered,1.01,2.1,-6.95
+273,2026-12-17T20:41:00+00:00,2026-12-19T15:00:00+00:00,League One,Wigan,Peterborough,Peterborough,0.25,1.93,0.5414,0.4961,1-1,Half covered,0.465,1.9,-1.51
+274,2026-12-17T20:41:00+00:00,2026-12-19T15:00:00+00:00,League Two,Swindon Town,Tranmere,Swindon Town,0.0,2.04,0.512,0.466,1-1,Push,0.0,2.06,-4.59
