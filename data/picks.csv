@@ -259,3 +259,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 255,2026-12-12T20:22:00+00:00,2026-12-14T20:15:00+00:00,Primeira Liga,Benfica,SC Braga,SC Braga,1.25,1.85,0.5609,0.5207,3-2,Half covered,0.425,2.03,-11.05
 260,2026-12-16T20:18:00+00:00,2026-12-18T17:30:00+00:00,2. Bundesliga,1. FC Nürnberg,VfL Osnabrück,VfL Osnabrück,0.75,1.87,0.5619,0.5155,2-2,Covered,0.87,1.81,-0.01
 259,2026-12-16T20:18:00+00:00,2026-12-18T19:45:00+00:00,Serie A,Lecce,Inter,Lecce,1.75,1.89,0.5456,0.5129,1-5,Not covered,-1.0,1.89,-2.59
+261,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Premier League,Brentford,Newcastle,Newcastle,0.5,1.94,0.5467,0.5026,1-4,Covered,0.94,1.86,1.71
+263,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Championship,Birmingham,West Ham,West Ham,-0.25,2.05,0.5163,0.4703,0-2,Covered,1.05,2.2,-9.47
+264,2026-12-17T20:41:00+00:00,2026-12-19T12:30:00+00:00,Championship,Watford,Bolton,Watford,-0.25,2.04,0.5338,0.4715,3-2,Covered,1.04,2.15,-7.6
