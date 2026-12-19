@@ -271,3 +271,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 274,2026-12-17T20:41:00+00:00,2026-12-19T15:00:00+00:00,League Two,Swindon Town,Tranmere,Swindon Town,0.0,2.04,0.512,0.466,1-1,Push,0.0,2.06,-4.59
 269,2026-12-17T20:41:00+00:00,2026-12-19T16:00:00+00:00,Süper Lig,Galatasaray,Alanyaspor,Alanyaspor,2.0,1.95,0.5481,0.4909,1-1,Covered,0.95,2.01,-5.76
 265,2026-12-17T20:41:00+00:00,2026-12-19T17:00:00+00:00,Serie A,AC Milan,Como,Como,0.0,1.98,0.5253,0.4936,1-1,Push,0.0,1.96,-1.0
+275,2026-12-17T20:41:00+00:00,2026-12-19T18:00:00+00:00,Super League Greece,Kifisia,Atromitos,Atromitos,0.25,1.94,0.5634,0.4935,2-1,Not covered,-1.0,2.1,-10.73
