@@ -276,3 +276,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 266,2026-12-17T20:41:00+00:00,2026-12-19T19:45:00+00:00,Serie A,AS Roma,Juventus,Juventus,0.5,1.93,0.545,0.5051,0-3,Covered,0.93,1.81,3.89
 267,2026-12-17T20:41:00+00:00,2026-12-19T20:00:00+00:00,Eredivisie,Utrecht,Heerenveen,Utrecht,0.25,1.93,0.549,0.5,0-0,Half covered,0.465,1.79,4.64
 268,2026-12-17T20:41:00+00:00,2026-12-19T20:00:00+00:00,La Liga,Barcelona,Real Sociedad,Real Sociedad,2.75,1.88,0.5714,0.5117,3-0,Half lost,-0.5,1.75,3.86
+284,2026-12-18T20:58:00+00:00,2026-12-20T11:15:00+00:00,Eredivisie,NEC Nijmegen,ADO Den Haag,ADO Den Haag,1.25,1.9,0.568,0.5065,3-0,Not covered,-1.0,1.88,-1.36
