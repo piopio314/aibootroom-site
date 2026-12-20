@@ -286,3 +286,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 286,2026-12-18T20:58:00+00:00,2026-12-20T15:30:00+00:00,Primeira Liga,Nacional,Moreirense,Moreirense,0.0,2.01,0.51,0.4793,1-1,Push,0.0,2.21,-11.46
 292,2026-12-18T20:58:00+00:00,2026-12-20T15:30:00+00:00,Super League Greece,Panathinaikos,Iraklis 1908,Iraklis 1908,2.0,2.01,0.537,0.4738,3-1,Push,0.0,2.07,-6.23
 289,2026-12-18T20:58:00+00:00,2026-12-20T16:00:00+00:00,Süper Lig,Beşiktaş,Rizespor,Beşiktaş,-1.5,2.02,0.5087,0.4767,3-0,Covered,1.02,1.88,4.87
+287,2026-12-18T20:58:00+00:00,2026-12-20T17:30:00+00:00,La Liga,Alaves,Elche,Alaves,-0.75,2.04,0.5159,0.4796,2-0,Covered,1.04,2.11,-5.25
+288,2026-12-18T20:58:00+00:00,2026-12-20T17:30:00+00:00,La Liga,Getafe,Levante,Getafe,-0.25,2.12,0.4835,0.4606,1-0,Covered,1.12,2.09,-0.46
+291,2026-12-18T20:58:00+00:00,2026-12-20T17:30:00+00:00,Super League Greece,Aris Thessalonikis,AEK Athens FC,Aris Thessalonikis,0.5,1.98,0.5282,0.4844,0-0,Covered,0.98,2.14,-10.65
