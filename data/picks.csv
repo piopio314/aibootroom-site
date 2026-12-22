@@ -292,3 +292,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 285,2026-12-18T20:58:00+00:00,2026-12-20T19:00:00+00:00,Eredivisie,PSV Eindhoven,PEC Zwolle,PEC Zwolle,2.5,1.93,0.5778,0.4974,1-0,Covered,0.93,2.04,-8.74
 281,2026-12-18T20:58:00+00:00,2026-12-20T19:45:00+00:00,Serie A,Atalanta,Napoli,Napoli,0.0,2.03,0.5033,0.4808,2-2,Push,0.0,2.07,-3.92
 293,2026-12-20T20:49:00+00:00,2026-12-22T18:45:00+00:00,Primeira Liga,SC Braga,Academico Viseu,SC Braga,-1.25,1.96,0.5349,0.4896,3-2,Half lost,-0.5,2.01,-4.76
+294,2026-12-21T00:53:00+00:00,2026-12-22T19:45:00+00:00,League One,Mansfield Town,Leyton Orient,Mansfield Town,-0.5,2.04,0.5084,0.4701,1-1,Not covered,-1.0,2.04,-2.98
