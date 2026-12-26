@@ -302,3 +302,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 302,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Huddersfield,Blackpool,Blackpool,1.5,1.81,0.5735,0.5299,1-1,Covered,0.81,2.06,-14.61
 303,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Luton,Bromley,Bromley,1.75,2.02,0.5259,0.4726,5-0,Not covered,-1.0,1.95,0.22
 304,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Oxford United,Plymouth,Plymouth,0.5,1.93,0.5291,0.4974,0-2,Covered,0.93,2.05,-8.45
+299,2026-12-24T20:17:00+00:00,2026-12-26T20:00:00+00:00,Premier League,Newcastle,Manchester City,Manchester City,-0.5,1.89,0.5714,0.5154,1-2,Covered,0.89,1.96,-5.5
