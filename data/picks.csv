@@ -294,3 +294,11 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 293,2026-12-20T20:49:00+00:00,2026-12-22T18:45:00+00:00,Primeira Liga,SC Braga,Academico Viseu,SC Braga,-1.25,1.96,0.5349,0.4896,3-2,Half lost,-0.5,2.01,-4.76
 294,2026-12-21T00:53:00+00:00,2026-12-22T19:45:00+00:00,League One,Mansfield Town,Leyton Orient,Mansfield Town,-0.5,2.04,0.5084,0.4701,1-1,Not covered,-1.0,2.04,-2.98
 296,2026-12-24T20:17:00+00:00,2026-12-26T12:30:00+00:00,Premier League,Aston Villa,Leeds,Aston Villa,-0.25,1.93,0.5375,0.5051,2-0,Covered,0.93,1.85,1.68
+295,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,Jupiler Pro League,Kortrijk,Cercle Brugge,Kortrijk,0.0,1.84,0.5579,0.5233,0-1,Not covered,-1.0,2.02,-11.3
+297,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,Premier League,Everton,Sunderland,Everton,-0.5,1.91,0.5637,0.5115,0-2,Not covered,-1.0,1.94,-3.53
+298,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,Premier League,Fulham,Brighton,Brighton,-0.5,1.91,0.5541,0.5115,0-4,Covered,0.91,1.85,1.32
+300,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,Championship,Cardiff,Millwall,Millwall,0.25,1.99,0.5143,0.4845,0-1,Covered,0.99,2.15,-10.15
+301,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Burton Albion,Sheffield Wednesday,Sheffield Wednesday,-0.5,2.05,0.5284,0.4675,1-1,Not covered,-1.0,2.08,-4.05
+302,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Huddersfield,Blackpool,Blackpool,1.5,1.81,0.5735,0.5299,1-1,Covered,0.81,2.06,-14.61
+303,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Luton,Bromley,Bromley,1.75,2.02,0.5259,0.4726,5-0,Not covered,-1.0,1.95,0.22
+304,2026-12-24T20:17:00+00:00,2026-12-26T15:00:00+00:00,League One,Oxford United,Plymouth,Plymouth,0.5,1.93,0.5291,0.4974,0-2,Covered,0.93,2.05,-8.45
