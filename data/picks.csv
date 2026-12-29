@@ -308,3 +308,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 307,2026-12-27T21:14:00+00:00,2026-12-29T19:30:00+00:00,Premier League,Hull City,Leeds,Leeds,-0.75,2.03,0.5547,0.4741,0-5,Covered,1.03,2.11,-6.27
 308,2026-12-27T21:14:00+00:00,2026-12-29T19:45:00+00:00,Championship,Watford,Wolves,Wolves,-1.25,2.06,0.506,0.4677,0-0,Not covered,-1.0,2.71,-26.29
 310,2026-12-27T21:14:00+00:00,2026-12-29T19:45:00+00:00,League One,Barnsley,Burton Albion,Barnsley,-0.75,1.93,0.5355,0.4961,4-1,Covered,0.93,1.78,4.91
+309,2026-12-27T21:14:00+00:00,2026-12-29T20:45:00+00:00,Primeira Liga,Benfica,Sporting CP,Sporting CP,0.75,1.99,0.5264,0.4845,3-1,Not covered,-1.0,1.98,-1.77
