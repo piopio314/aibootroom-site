@@ -309,3 +309,6 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 308,2026-12-27T21:14:00+00:00,2026-12-29T19:45:00+00:00,Championship,Watford,Wolves,Wolves,-1.25,2.06,0.506,0.4677,0-0,Not covered,-1.0,2.71,-26.29
 310,2026-12-27T21:14:00+00:00,2026-12-29T19:45:00+00:00,League One,Barnsley,Burton Albion,Barnsley,-0.75,1.93,0.5355,0.4961,4-1,Covered,0.93,1.78,4.91
 309,2026-12-27T21:14:00+00:00,2026-12-29T20:45:00+00:00,Primeira Liga,Benfica,Sporting CP,Sporting CP,0.75,1.99,0.5264,0.4845,3-1,Not covered,-1.0,1.98,-1.77
+311,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Fulham,Arsenal,Arsenal,-1.0,1.84,0.5619,0.5306,1-2,Push,0.0,1.95,-7.53
+312,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Manchester United,Sunderland,Manchester United,-1.0,2.02,0.5173,0.4821,2-0,Covered,1.02,1.93,2.8
+313,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Newcastle,Nottingham Forest,Nottingham Forest,0.25,2.05,0.4981,0.4757,2-2,Half covered,0.525,2.25,-11.18
