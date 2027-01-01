@@ -313,3 +313,7 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 312,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Manchester United,Sunderland,Manchester United,-1.0,2.02,0.5173,0.4821,2-0,Covered,1.02,1.93,2.8
 313,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Newcastle,Nottingham Forest,Nottingham Forest,0.25,2.05,0.4981,0.4757,2-2,Half covered,0.525,2.25,-11.18
 315,2026-12-30T20:10:00+00:00,2027-01-01T12:30:00+00:00,Championship,Millwall,Wolves,Wolves,-0.5,2.03,0.5206,0.4741,2-0,Not covered,-1.0,2.13,-7.3
+314,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,Championship,Bristol City,West Ham,West Ham,-1.0,2.08,0.4909,0.4625,1-2,Push,0.0,2.22,-8.9
+316,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,Championship,Norwich,Lincoln,Lincoln,0.75,1.99,0.5465,0.4831,3-0,Not covered,-1.0,1.98,-1.77
+317,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,Championship,West Brom,Stoke City,Stoke City,0.25,1.91,0.5395,0.5039,1-0,Not covered,-1.0,1.98,-5.72
+318,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,League Two,Crewe,Oldham,Oldham,0.0,1.82,0.5631,0.5223,1-2,Covered,0.82,2.18,-19.99
