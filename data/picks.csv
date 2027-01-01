@@ -312,3 +312,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 311,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Fulham,Arsenal,Arsenal,-1.0,1.84,0.5619,0.5306,1-2,Push,0.0,1.95,-7.53
 312,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Manchester United,Sunderland,Manchester United,-1.0,2.02,0.5173,0.4821,2-0,Covered,1.02,1.93,2.8
 313,2026-12-28T20:16:00+00:00,2026-12-30T19:30:00+00:00,Premier League,Newcastle,Nottingham Forest,Nottingham Forest,0.25,2.05,0.4981,0.4757,2-2,Half covered,0.525,2.25,-11.18
+315,2026-12-30T20:10:00+00:00,2027-01-01T12:30:00+00:00,Championship,Millwall,Wolves,Wolves,-0.5,2.03,0.5206,0.4741,2-0,Not covered,-1.0,2.13,-7.3
