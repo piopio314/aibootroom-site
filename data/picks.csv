@@ -317,3 +317,4 @@ pick,published_utc,kickoff_utc,league,home,away,pick_team,line,reference_price,m
 316,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,Championship,Norwich,Lincoln,Lincoln,0.75,1.99,0.5465,0.4831,3-0,Not covered,-1.0,1.98,-1.77
 317,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,Championship,West Brom,Stoke City,Stoke City,0.25,1.91,0.5395,0.5039,1-0,Not covered,-1.0,1.98,-5.72
 318,2026-12-30T20:10:00+00:00,2027-01-01T15:00:00+00:00,League Two,Crewe,Oldham,Oldham,0.0,1.82,0.5631,0.5223,1-2,Covered,0.82,2.18,-19.99
+319,2026-12-31T20:53:00+00:00,2027-01-02T12:30:00+00:00,Premier League,Brighton,Manchester United,Brighton,-0.75,2.06,0.5098,0.4731,4-2,Covered,1.06,2.01,0.1
